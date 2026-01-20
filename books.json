@@ -1,0 +1,97 @@
+{
+  "version":0,
+  "books": [
+    {
+      "id": "bhagavad-gita",
+      "title": {
+        "en": "Bhagavad Gita",
+        "hi": "भगवद गीता",
+        "mr": "भगवद गीता",
+        "bn": "ভগবদ গীতা",
+        "te": "భగవద్గీత",
+        "ta": "பகவத் கீதை"
+      },
+      "author": {
+        "en": "Vyasa",
+        "hi": "व्यास",
+        "mr": "व्यास",
+        "bn": "ব্যাস",
+        "te": "వ్యాస",
+        "ta": "வியாசர்"
+      },
+      "description": {
+        "en": "The eternal wisdom of Lord Krishna",
+        "hi": "भगवान कृष्ण का शाश्वत ज्ञान",
+        "mr": "भगवान कृष्णाचे शाश्वत ज्ञान",
+        "bn": "ভগবান কৃষ্ণের চিরন্তন জ্ঞান",
+        "te": "భగవాన్ కృష్ణుని శాశ్వత జ్ఞానం",
+        "ta": "பகவான் கிருஷ்ணரின் நித்திய ஞானம்"
+      },
+      "category": "Krishna",
+      "languages": ["en", "hi", "mr", "bn", "te", "ta"],   
+      "volumes": [
+        {
+          "id": "chapter-1",
+          "title": {
+            "en": "Chapter 1: Arjuna's Dilemma",
+            "hi": "अध्याय 1: अर्जुन का दुविधा",
+            "mr": "अध्याय 1: अर्जुनाची दुविधा",
+            "bn": "অধ্যায় ১: অর্জুনের দ্বিধা",
+            "te": "అధ్యాయం 1: అర్జునుని సందేహం",
+            "ta": "அத்தியாயம் 1: அர்ஜுனனின் குழப்பம்"
+          },
+          "content": "Sample content for Chapter 1...",
+          "pages": 25,
+          "url": "https://res.cloudinary.com/dlu4hxjxs/image/upload/v1756176087/Bhagavad-Gita-Hindi_full_frrh5k.pdf"
+        }
+      ],
+      "image": "https://images.pexels.com/photos/8471831/pexels-photo-8471831.jpeg"
+    },
+    {
+      "id": "vishnu-puran",
+      "title": {
+        "en": "Vishnu Purana",
+        "hi": "विष्णु पुराण",
+        "mr": "विष्णु पुराण",
+        "bn": "বিষ্ণু পুরাণ",
+        "te": "విష్ణు పురాణం",
+        "ta": "விஷ்ணு புராணம்"
+      },
+      "author": {
+        "en": "Vyasa",
+        "hi": "व्यास",
+        "mr": "व्यास",
+        "bn": "ব্যাস",
+        "te": "వ్యాస",
+        "ta": "வியாசர்"
+      },
+      "description": {
+        "en": "Teachings and stories of Lord Vishnu",
+        "hi": "भगवान विष्णु की शिक्षाएँ और कथाएँ",
+        "mr": "भगवान विष्णुच्या शिकवणी व कथा",
+        "bn": "ভগবান বিষ্ণুর শিক্ষা ও কাহিনী",
+        "te": "భగవాన్ విష్ణువు యొక్క బోధనలు",
+        "ta": "விஷ்ணு பெருமானின் போதனைகள் மற்றும் கதைகள்"
+      },
+      "category": "Vishnu",
+      "languages": ["en", "hi", "mr", "bn", "te", "ta"],   
+      "volumes": [
+        {
+          "id": "pratham-ansh",
+          "title": {
+            "en": "Pratham Ansh",
+            "hi": "प्रथम अंश",
+            "mr": "प्रथम अंश",
+            "bn": "প্রথম অংশ",
+            "te": "ప్రథమ అంస",
+            "ta": "முதல் பாகம்"
+          },
+          "content": "Stories of Lord Vishnu...",
+          "pages": 70,
+          "url": "https://example.com/vishnu-puran.pdf"
+        }
+      ],
+      "image": "https://images.pexels.com/photos/3759650/pexels-photo-3759650.jpeg"
+    }
+  ]
+}
